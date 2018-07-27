@@ -10,6 +10,8 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Fix And add back economy
 - [ ] Fix /repair
 - [ ] Add back /alias, the old plugin, back to life!
+- [ ] Finish ranks.
+- [ ] Add Youtube and YoutubePlus rank back!
 
 Skyblock related:
 - [X] Add /is
