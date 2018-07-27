@@ -1,0 +1,31 @@
+Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may arise within MCPE v1.5.0):
+- [ ] Bounties.
+- [ ] Crates
+- [ ] Custom enchants - Working on it.
+- [X] Fix spawners
+- [X] Add skyblock plugin
+- [ ] Work on server builds
+- [X] Fix Faction commands
+- [X] Update to MCPE v1.5.0
+- [ ] Fix And add back economy
+- [ ] Fix /repair
+- [ ] Add back /alias, the old plugin, back to life!
+
+Skyblock related:
+- [X] Add /is
+- [X] Add /is create
+- [X] Add /is invite
+- [X] Add /is accept
+- [ ] Add /is deny
+- [ ] Add /is disband
+- [ ] Add /is transferleader
+- [X] Add /is visit
+- [X] Add /is members
+- [X] Add /is join
+- [X] Add /is leave
+- [X] Add /is lock
+- [X] Add /is help
+Others:
+- [X] Add back the end world
+- [X] Add back the nether world
+
