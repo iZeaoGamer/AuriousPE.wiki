@@ -1,4 +1,4 @@
-Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may arise within MCPE v1.5.0):
+Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may rise within MCPE v1.5.0):
 - [ ] Bounties.
 - [ ] Crates
 - [ ] Custom enchants - Working on it.
