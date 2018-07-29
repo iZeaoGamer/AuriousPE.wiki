@@ -29,6 +29,7 @@ Skyblock related:
 - [X] Add /is leave
 - [X] Add /is lock
 - [X] Add /is help
+
 Others:
 - [X] Add back the end world
 - [X] Add back the nether world
