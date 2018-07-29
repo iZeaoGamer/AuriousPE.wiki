@@ -4,14 +4,16 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Custom enchants - Working on it.
 - [X] Fix spawners
 - [X] Add skyblock plugin
-- [ ] Work on server builds
+- [X] Work on server builds
 - [X] Fix Faction commands
 - [X] Update to MCPE v1.5.0
-- [ ] Fix And add back economy
-- [ ] Fix /repair
+- [X] Fix And add back economy
+- [X] Fix /repair
 - [ ] Add back /alias, the old plugin, back to life!
 - [ ] Finish ranks.
-- [ ] Add Youtube and YoutubePlus rank back!
+- [X] Add Youtube and YoutubePlus rank back!
+- [X] Add Parkour
+- [ ] Add kits!
 
 Skyblock related:
 - [X] Add /is
