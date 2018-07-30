@@ -1,5 +1,5 @@
 Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may rise within MCPE v1.5.0):
-- [ ] Bounties.
+- [X] Bounties.
 - [ ] Crates
 - [ ] Custom enchants - Working on it.
 - [X] Fix spawners
@@ -9,7 +9,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Update to MCPE v1.5.0
 - [X] Fix And add back economy
 - [X] Fix /repair
-- [ ] Add back /alias, the old plugin, back to life!
+- [X] Add back /alias, the old plugin, back to life!
 - [ ] Finish ranks.
 - [X] Add Youtube and YoutubePlus rank back!
 - [X] Add Parkour
