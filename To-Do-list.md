@@ -80,3 +80,6 @@ Ranks:
 
 ClearLag:
 - [X] Add Auto clearlagg timer.
+
+Auto Restart:
+- [ ] Add a new feature, where when the server restarts, you're automatically teleporting back to the server without having to go to the main minecraft screen.
