@@ -14,7 +14,12 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Add Youtube and YoutubePlus rank back!
 - [X] Add Parkour
 - [ ] Add kits!
-
+- [X] Add /wild
+- [ ] Add Vote rewards
+- [ ] Add top voter floating text.
+- [X] Fix Shop exploits
+- [ ] Add /sell
+ 
 Skyblock related:
 - [X] Add /is
 - [X] Add /is create
