@@ -42,7 +42,8 @@ Crates related:
 - [ ] Added Legendary crate
 - [ ] Added Mythic Crate.
  
-Others:
+Worlds:
 - [X] Add back the end world
 - [X] Add back the nether world
+- [X] Fix world spawnpoint issue, teleporting others to a random location on join (after a server restart
 
