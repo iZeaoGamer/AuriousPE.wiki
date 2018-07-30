@@ -30,6 +30,13 @@ Skyblock related:
 - [X] Add /is lock
 - [X] Add /is help
 
+Crates related:
+- [X] Added Common crate
+- [X] Added Uncommon Crate
+- [ ] Added Vote crate.
+- [ ] Added Legendary crate
+- [ ] Added Mythic Crate.
+ 
 Others:
 - [X] Add back the end world
 - [X] Add back the nether world
