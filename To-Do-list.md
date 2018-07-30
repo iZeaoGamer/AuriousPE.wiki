@@ -19,6 +19,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Add top voter floating text.
 - [X] Fix Shop exploits
 - [ ] Add /sell
+- [X] Added ChatScrambler system
  
 Skyblock related:
 - [X] Add /is
@@ -47,3 +48,10 @@ Worlds:
 - [X] Add back the nether world
 - [X] Fix world spawnpoint issue, teleporting others to a random location on join (after a server restart
 
+Server builds:
+- [X] Added a server spawn
+- [X] Added rules
+- [X] Added Youtube and Youtube+ rules
+- [X] Added the slappers and the build team who built for the server.
+- [X] Added PvP Arena
+- [ ] Claimed server builds.
