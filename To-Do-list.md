@@ -23,6 +23,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Add ChatScrambler system
 - [X] Add ClearLag. 
 - [ ] Add Auto server restart.
+- [X] Add Player Vaults.
 
 Skyblock related:
 - [X] Add /is
