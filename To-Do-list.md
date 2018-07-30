@@ -2,6 +2,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Bounties.
 - [ ] Crates
 - [ ] Custom enchants - Working on it.
+- [ ] Added Custom enchants shop!
 - [X] Fix spawners
 - [X] Add skyblock plugin
 - [X] Work on server builds
@@ -55,3 +56,22 @@ Server builds:
 - [X] Added the slappers and the build team who built for the server.
 - [X] Added PvP Arena
 - [ ] Claimed server builds.
+
+Kits:
+- [ ] Add Starter kit
+- [ ] Add Once kit.
+- [ ] Add Voter kit
+- [ ] Add Youtube kit
+- [ ] Add Youtube+ kit.
+- [ ] Add donor kits
+
+Ranks:
+- [X] Add Guest rank.
+- [X] Add Mod rank.
+- [X] Add SR.Mod rank.
+- [X] Add Admin rank.
+- [ ] Add SR.Admin rank.
+- [X] Add Owner rank.
+- [X] Add Youtube rank.
+- [X] Add Youtube+ Rank.
+- [ ] Add donor ranks.
