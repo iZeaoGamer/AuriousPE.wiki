@@ -20,7 +20,8 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Add top voter floating text.
 - [X] Fix Shop exploits
 - [ ] Add /sell
-- [X] Added ChatScrambler system
+- [X] Add ChatScrambler system
+- [X] Add ClearLag. 
  
 Skyblock related:
 - [X] Add /is
@@ -75,3 +76,6 @@ Ranks:
 - [X] Add Youtube rank.
 - [X] Add Youtube+ Rank.
 - [ ] Add donor ranks.
+
+ClearLag:
+- [X] Add Auto clearlagg timer.
