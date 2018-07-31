@@ -2,10 +2,10 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Bounties.
 - [ ] Crates
 - [ ] Custom enchants - Working on it.
-- [ ] Added Custom enchants shop!
+- [ ] Add Custom enchants shop!
 - [X] Fix spawners
 - [X] Add skyblock plugin
-- [X] Work on server builds
+- [ ] Work on server builds
 - [X] Fix Faction commands
 - [X] Update to MCPE v1.5.0
 - [X] Fix And add back economy
