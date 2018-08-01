@@ -22,7 +22,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Add /sell
 - [X] Add ChatScrambler system
 - [X] Add ClearLag. 
-- [ ] Add Auto server restart.
+- [X] Add Auto server restart.
 - [X] Add Player Vaults.
 
 Skyblock related:
@@ -80,8 +80,8 @@ Ranks:
 - [X] Add Youtube+ Rank.
 - [ ] Add donor ranks.
 
-ClearLag:
+ClearLag related:
 - [X] Add Auto clearlagg timer.
 
-Auto Restart:
-- [ ] Add a new feature, where when the server restarts, you're automatically teleporting back to the server without having to go to the main minecraft screen.
+Auto Restart related:
+- [X] Add Auto server restarting system.
