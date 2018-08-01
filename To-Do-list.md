@@ -24,6 +24,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Add ClearLag. 
 - [X] Add Auto server restart.
 - [X] Add Player Vaults.
+- [X] Add CombatLog system.
 
 Skyblock related:
 - [X] Add /is
