@@ -2,7 +2,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Bounties.
 - [ ] Crates
 - [ ] Custom enchants - Working on it.
-- [ ] Add Custom enchants shop!
+- [ ] Add Custom enchants shop! (Not confirmed yet.)
 - [X] Fix spawners
 - [X] Add skyblock plugin
 - [ ] Work on server builds
@@ -42,15 +42,16 @@ Skyblock related:
 
 Crates related:
 - [X] Added Common crate
-- [X] Added Uncommon Crate
-- [ ] Added Vote crate.
-- [ ] Added Legendary crate
-- [ ] Added Mythic Crate.
+- [X] Add Uncommon Crate
+- [X] Add Vote crate.
+- [ ] Add Legendary crate
+- [X] Add Mythic Crate.
  
 Worlds:
 - [X] Add back the end world
 - [X] Add back the nether world
 - [X] Fix world spawnpoint issue, teleporting others to a random location on join (after a server restart
+- [X] Fix /spawn from teleporting the player ONLY to a world spawn, instead of the main spawn.
 
 Server builds:
 - [X] Added a server spawn
