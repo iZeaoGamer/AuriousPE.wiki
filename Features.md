@@ -23,3 +23,21 @@ Here are our features within the crates:
 * Vote for awesome rewards!
 
 * Awesome Shop plugin!
+
+* Factions and Skyblock are together! :)
+
+* Youtube rank!
+
+* Parkour (Void themed as well)
+
+* Nice builds!
+
+* Nice staff!
+
+* Custom enchants implementation!
+
+* Vanilla enchants implemented!
+
+* Vanilla update (Includes: Working spawners, a proper nether and end worlds, mobs, a lot of new items, and more.)
+
+* Different seasons = Different implementations, and more better seasons than before.
