@@ -79,6 +79,7 @@ Ranks:
 - [X] Add Youtube rank.
 - [X] Add Youtube+ Rank.
 - [ ] Add donor ranks.
+- [ ] Add Voter rank. (Not confirmed yet.)
 
 ClearLag related:
 - [X] Add Auto clearlagg timer.
