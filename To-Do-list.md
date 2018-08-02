@@ -1,8 +1,9 @@
 Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may rise within MCPE v1.5.0):
 - [X] Bounties.
-- [ ] Crates
+- [X] Crates
 - [ ] Custom enchants - Working on it.
 - [ ] Add Custom enchants shop! (Not confirmed yet.)
+- [X] FIx /shop completely!
 - [X] Fix spawners
 - [X] Add skyblock plugin
 - [ ] Work on server builds
@@ -32,7 +33,7 @@ Skyblock related:
 - [X] Add /is invite
 - [X] Add /is accept
 - [ ] Add /is deny
-- [ ] Add /is disband
+- [X] Add /is disband
 - [ ] Add /is transferleader
 - [X] Add /is visit
 - [X] Add /is members
@@ -45,7 +46,7 @@ Crates related:
 - [X] Added Common crate
 - [X] Add Uncommon Crate
 - [X] Add Vote crate.
-- [ ] Add Legendary crate
+- [X] Add Legendary crate
 - [X] Add Mythic Crate.
  
 Worlds:
@@ -63,12 +64,18 @@ Server builds:
 - [ ] Claimed server builds.
 
 Kits:
-- [ ] Add Starter kit
+- [X] Add Starter kit
 - [ ] Add Once kit.
 - [ ] Add Voter kit
-- [ ] Add Youtube kit
-- [ ] Add Youtube+ kit.
+- [X] Add Youtube kit
+- [X] Add Youtube+ kit.
 - [ ] Add donor kits
+- [X] Add Common Key kit.
+- [X] Add Uncommon key kit!
+- [X] Add Vote key kit!
+- [X] Add Mythic key kit!
+- [X] Add Legendary key kit!
+- [ ] Add two types of kits! 1. Paid kits - You can get any kit, but it will cost. 2, Ranked kits - Kits for certain ranks only, but they aren’t paid, they are just on a cooldown.
 
 Ranks:
 - [X] Add Guest rank.
@@ -87,3 +94,4 @@ ClearLag related:
 
 Auto Restart related:
 - [X] Add Auto server restarting system.
+- [X] Add server transfer upon restart - BETA
