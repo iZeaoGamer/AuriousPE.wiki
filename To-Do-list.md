@@ -5,7 +5,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Fix /shop completely!
 - [X] Fix spawners
 - [X] Add skyblock plugin
-- [ ] Work on server builds
+- [X] Work on server builds
 - [X] Fix Faction commands
 - [X] Update to MCPE v1.5.0
 - [X] Fix And add back economy
@@ -19,7 +19,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Add Vote rewards
 - [ ] Add top voter floating text.
 - [X] Fix Shop exploits
-- [ ] Add /sell
+- [ ] Sell (/sell)
 - [X] Add ChatScrambler system
 - [X] Add ClearLag. 
 - [X] Add Auto server restart.
@@ -96,3 +96,7 @@ ClearLag related:
 Auto Restart related:
 - [X] Add Auto server restarting system.
 - [X] Add server transfer upon restart - BETA
+
+Sell Related:
+- [ ] Configure the sell prices, and make it generally work.
+- [X] Add /sell
