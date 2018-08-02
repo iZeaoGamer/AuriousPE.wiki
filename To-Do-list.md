@@ -1,7 +1,7 @@
 Here is our full-to do list for AuriousPE (Keep in mind - It will most likely get updated from time to time, as our server is currently in the ALPHA stages, which means it has not been tested, and bugs may rise within MCPE v1.5.0):
 - [X] Bounties.
 - [X] Crates
-- [ ] Custom enchants - Working on it.
+- [X] Custom enchants
 - [X] Fix /shop completely!
 - [X] Fix spawners
 - [X] Add skyblock plugin
@@ -14,7 +14,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Finish ranks.
 - [X] Add Youtube and YoutubePlus rank back!
 - [X] Add Parkour
-- [ ] Add kits!
+- [X] Add kits!
 - [X] Add /wild
 - [ ] Add Vote rewards
 - [ ] Add top voter floating text.
@@ -64,8 +64,8 @@ Server builds:
 
 Kits:
 - [X] Add Starter kit
-- [ ] Add Once kit.
-- [ ] Add Voter kit
+- [X] Add Once kit.
+- [X] Add Voter kit
 - [X] Add Youtube kit
 - [X] Add Youtube+ kit.
 - [ ] Add donor kits
@@ -74,14 +74,15 @@ Kits:
 - [X] Add Vote key kit!
 - [X] Add Mythic key kit!
 - [X] Add Legendary key kit!
-- [ ] Add two types of kits! 1. Paid kits - You can get any kit, but it will cost. 2, Ranked kits - Kits for certain ranks only, but they aren’t paid, they are just on a cooldown.
+- [X] Add food kit.
+- [X] Add two types of kits! 1. Paid kits - You can get any kit, but it will cost. 2, Ranked kits - Kits for certain ranks only, but they aren’t paid, they are just on a cooldown.
 
 Ranks:
 - [X] Add Guest rank.
 - [X] Add Mod rank.
 - [X] Add SR.Mod rank.
 - [X] Add Admin rank.
-- [ ] Add SR.Admin rank.
+- [X] Add SR.Admin rank.
 - [X] Add Owner rank.
 - [X] Add Youtube rank.
 - [X] Add Youtube+ Rank.
