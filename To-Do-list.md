@@ -2,8 +2,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Bounties.
 - [X] Crates
 - [ ] Custom enchants - Working on it.
-- [ ] Add Custom enchants shop! (Not confirmed yet.)
-- [X] FIx /shop completely!
+- [X] Fix /shop completely!
 - [X] Fix spawners
 - [X] Add skyblock plugin
 - [ ] Work on server builds
@@ -88,6 +87,7 @@ Ranks:
 - [X] Add Youtube+ Rank.
 - [ ] Add donor ranks.
 - [ ] Add Voter rank. (Not confirmed yet.)
+- [ ] Add and fix permissions / commands.
 
 ClearLag related:
 - [X] Add Auto clearlagg timer.
