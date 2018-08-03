@@ -19,7 +19,7 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [ ] Add Vote rewards
 - [ ] Add top voter floating text.
 - [X] Fix Shop exploits
-- [ ] Sell (/sell)
+- [X] Sell (/sell)
 - [X] Add ChatScrambler system
 - [X] Add ClearLag. 
 - [X] Add Auto server restart.
@@ -60,7 +60,7 @@ Server builds:
 - [X] Added Youtube and Youtube+ rules
 - [X] Added the slappers and the build team who built for the server.
 - [X] Added PvP Arena
-- [ ] Claimed server builds.
+- [X] Claimed server builds.
 
 Kits:
 - [X] Add Starter kit
@@ -98,5 +98,9 @@ Auto Restart related:
 - [X] Add server transfer upon restart - BETA
 
 Sell Related:
-- [ ] Configure the sell prices, and make it generally work.
+- [X] Add /sell info - Checks information on the item you're holding.
+- [X] Add the price it sells for (totalprice) in /sell info.
+- [X] Add CustomEnchants support for /sell info
+- [X] Add list of enchantments this player is holding (And CustomEnchants) as well in /sell info.
+- [X] Configure the sell prices, and make it generally work.
 - [X] Add /sell
