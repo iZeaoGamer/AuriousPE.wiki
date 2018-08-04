@@ -68,7 +68,6 @@ Kits:
 - [X] Add Voter kit
 - [X] Add Youtube kit
 - [X] Add Youtube+ kit.
-- [ ] Add donor kits
 - [X] Add Common Key kit.
 - [X] Add Uncommon key kit!
 - [X] Add Vote key kit!
@@ -86,8 +85,7 @@ Ranks:
 - [X] Add Owner rank.
 - [X] Add Youtube rank.
 - [X] Add Youtube+ Rank.
-- [ ] Add donor ranks.
-- [ ] Add Voter rank. (Not confirmed yet.)
+- [X] Add Voter rank.
 - [ ] Add and fix permissions / commands.
 
 ClearLag related:
