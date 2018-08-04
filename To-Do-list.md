@@ -25,6 +25,9 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Add Auto server restart.
 - [X] Add Player Vaults.
 - [X] Add CombatLog system.
+- [ ] Add Auto broadcast system
+- [ ] Add HUD system!
+- [ ] Add Custom alerts system!
 
 Skyblock related:
 - [X] Add /is
@@ -102,3 +105,9 @@ Sell Related:
 - [X] Add list of enchantments this player is holding (And CustomEnchants) as well in /sell info.
 - [X] Configure the sell prices, and make it generally work.
 - [X] Add /sell
+
+Custom Alerts related:
+- [ ] Add a custom MOTD.
+- [ ] Add a custom whitelist message.
+- [ ] Add a custom outdated server message
+- [ ] Add a custom outdated client message!
