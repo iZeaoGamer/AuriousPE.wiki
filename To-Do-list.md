@@ -11,12 +11,12 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Fix And add back economy
 - [X] Fix /repair
 - [X] Add back /alias, the old plugin, back to life!
-- [ ] Finish ranks.
+- [X] Finish ranks.
 - [X] Add Youtube and YoutubePlus rank back!
 - [X] Add Parkour
 - [X] Add kits!
 - [X] Add /wild
-- [ ] Add Vote rewards
+- [X] Add Vote rewards
 - [ ] Add top voter floating text.
 - [X] Fix Shop exploits
 - [X] Sell (/sell)
@@ -25,9 +25,9 @@ Here is our full-to do list for AuriousPE (Keep in mind - It will most likely ge
 - [X] Add Auto server restart.
 - [X] Add Player Vaults.
 - [X] Add CombatLog system.
-- [ ] Add Auto broadcast system
-- [ ] Add HUD system!
-- [ ] Add Custom alerts system!
+- [X] Add Auto broadcast system
+- [X] Add HUD system!
+- [X] Add Custom alerts system!
 
 Skyblock related:
 - [X] Add /is
@@ -89,7 +89,7 @@ Ranks:
 - [X] Add Youtube rank.
 - [X] Add Youtube+ Rank.
 - [X] Add Voter rank.
-- [ ] Add and fix permissions / commands.
+- [X] Add and fix permissions / commands.
 
 ClearLag related:
 - [X] Add Auto clearlagg timer.
@@ -107,7 +107,7 @@ Sell Related:
 - [X] Add /sell
 
 Custom Alerts related:
-- [ ] Add a custom MOTD.
-- [ ] Add a custom whitelist message.
-- [ ] Add a custom outdated server message
-- [ ] Add a custom outdated client message!
+- [X] Add a custom MOTD.
+- [X] Add a custom whitelist message.
+- [X] Add a custom outdated server message
+- [X] Add a custom outdated client message!
